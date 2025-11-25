@@ -1,0 +1,276 @@
+
+.background  {
+	background-image: url("../img/colors.jpg");
+	background-color: #cccccc;
+}
+
+.text {
+	min-width: 100%;
+	min-height: 100%;
+	display: block;
+	position: relative;
+	padding-left: 24px;
+	padding-top: 8px;
+	cursor: pointer;
+	font-size: 18px;
+	user-select: none;
+}
+
+.value {
+	min-width: 100%;
+	min-height: 100%;
+	display: block;
+	position: relative;
+	padding-left: 32px;
+	padding-top: 8px;
+	cursor: pointer;
+	font-size: 18px;
+	user-select: none;
+}
+
+.header {
+	position: absolute;
+	display: block;
+	padding: 18px 0px 18px 0px;
+	width: 100%;
+	height: 32px;
+	text-align: center;
+	font-family: Verdana;
+	font-size: 26px;
+	background-color: #ffffff33;
+}
+
+.drawer {
+	position: absolute;
+	top: 16px;
+	height: 36px;
+	left: 5%;
+}
+
+.title {
+    user-select: none;
+	top: 28px;
+	color: #ffffff;
+}
+
+.logo {
+	position: absolute;
+	top: 8px;
+	height: 48px;
+	right: 5%;
+}
+
+.track {
+	display: none;
+}
+
+.download {
+	display: visible;
+	height: 36px;
+	width: 72px;
+}
+
+.elevation-container {
+	display: grid;
+	width: 100%;
+	grid-column-gap: 5px;
+	grid-row-gap: 5px;
+	grid-template-columns: auto 324px auto;
+	padding: 10px 0px 10px 0px;
+	text-align: center;
+	color: #dddddd;
+	position: relative;
+}
+
+.elevation-container img {
+	width: 72px; 
+	height: 72px;
+}
+
+.gpx {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	height: 72px;
+	width: 72px;
+	border: 1px solid #aaaaaa;
+	border-radius: 15px;
+	background-color: #cccccc;
+}
+
+.maingroup {
+	grid-row: 1;
+	grid-column: 2;
+	z-index: -1;
+	width: 324px;
+	height: 372px;
+	padding: 16px 0px 16px 0px;
+	border: 2px solid #eeeeee;
+	display: grid;
+	position: absolute;
+	grid-template-columns: 212px 0px 112px;
+	grid-template-rows: 32px 12px 32px 12px 32px 12px 32px 12px 32px 12px 32px 32px auto;
+}
+
+.main11 {
+	padding-left: 32px;
+	text-align: left;
+	grid-row: 1;
+	grid-column: 1;
+}
+
+.main13 {
+	text-align: left;
+	grid-row: 1;
+	grid-column: 3;
+}
+
+.main31 {
+	padding-left: 32px;
+	text-align: left;
+	grid-row: 3;
+	grid-column: 1;
+}
+
+.main33 {
+	text-align: left;
+	grid-row: 3;
+	grid-column: 3;
+}
+
+.main51 {
+	padding-left: 32px;
+	text-align: left;
+	grid-row: 5;
+	grid-column: 1;
+}
+
+.main53 {
+	text-align: left;
+	grid-row: 5;
+	grid-column: 3;
+}
+
+.main71 {
+	padding-left: 32px;
+	text-align: left;
+	grid-row: 7;
+	grid-column: 1;
+}
+
+.main73 {
+	text-align: left;
+	grid-row: 7;
+	grid-column: 3;
+}
+.main91 {
+	text-align: left;
+	grid-row: 9;
+	grid-column: 1;
+}
+
+.main93 {
+	text-align: left;
+	grid-row: 9;
+	grid-column: 3;
+}
+.main111 {
+	text-align: left;
+	grid-row: 11;
+	grid-column: 1;
+}
+
+.main113 {
+	text-align: left;
+	grid-row: 11;
+	grid-column: 3;
+}
+
+.main131 {
+	top: 0px;
+	left: 116px;
+	grid-row: 13;
+	grid-column: 1;
+}
+
+.gpx {
+	position: absolute;
+	height: 72px;
+	width: 72px;
+	border: 1px solid #aaaaaa;
+	border-radius: 15px;
+	background-color: #cccccc;
+}
+
+.progress-container {
+	position: absolute;
+	grid-row: 13;
+	grid-column: 1;
+	z-index: -1;
+	display: inline-block;
+	background: #aaaaaa;
+	top: 24px;
+	left: 36px;
+	width: 240px;
+	height: 24px;
+	border-radius: 6px;
+	overflow: hidden;
+	visibility: hidden;
+}
+
+.download {
+	position: absolute;
+	grid-row: 13;
+	grid-column: 1;
+	z-index: 1;
+	display: block;
+	background: #cccccc;
+	top: 12px;
+	width: 72px;
+	height: 48px;
+	border-radius: 6px;
+	visibility: hidden;
+}
+.button-yes {
+	left: 76px;
+}
+
+.button-no {
+	left: 168px;
+}
+
+.progress-indicator {
+	position: absolute;
+	grid-row: 13;
+	grid-column: 1;
+	z-index: 1;
+	display: inline-block;
+	background: #888888;
+	top: 24px;
+	left: 36px;
+	width: 0px;
+	max-width: 240px;
+	height: 24px;
+	border-radius: 6px;
+	overflow: hidden;
+	visibility: hidden;
+}
+
+.progress {
+	-webkit-appearance: none;
+	position: absolute;
+	top: 16px;
+	left: 72px;
+	height: 32px;
+	width: 156px;
+	background-color: #333333; 
+	grid-row: 13;
+	grid-column: 1;
+}
+
+.sound {
+	width: 48px; 
+	height: 48px;
+	border: 4px solid #406080;
+	border-radius: 125px;
+}

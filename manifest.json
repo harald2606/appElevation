@@ -1,0 +1,59 @@
+{
+	"dir": "ltr",
+	"lang": "de-DE",
+	"name": "ElevationAnalyzer",
+	"short_name": "ElevationAnalyzer",
+	"description": "ElevationAnalyzer as PWA",
+	"icons": [
+    {
+      "src": "img/yoda72.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    },
+    {
+      "src": "img/yoda96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "img/yoda128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "img/yoda144.png",
+      "sizes": "144x144",
+      "type": "image/png"
+    },
+    {
+      "src": "img/yoda152.png",
+      "sizes": "152x152",
+      "type": "image/png"
+    },
+    {
+      "src": "img/yoda192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+	{
+	  "src": "img/yoda256.png",
+	  "sizes": "256x256",
+	  "type": "image/png"
+    },
+    {
+      "src": "img/yoda384.png",
+      "sizes": "384x384",
+      "type": "image/png"
+    },
+    {
+      "src": "img/yoda512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+	"background_color": "white",
+	"theme_color": "#f4f4f4",
+	"start_url": "./index.html",
+	"display": "standalone",
+	"orientation": "any"
+}

@@ -1,0 +1,25 @@
+/* The toast - position it at the bottom and in the middle of the screen */
+#Toast {
+	visibility: hidden; /* Hidden by default. Visible on click */
+	background-color: #666; /* Grey background color */
+	color: #fff; /* White text color */
+	text-align: center; /* Centered text */
+	border-radius: 40px; /* Rounded borders */
+	padding: 12px; /* Padding */
+	position: fixed; /* Sit on top of the screen */
+	z-index: 1; /* Add a z-index if needed */
+	left: 50%; /* Center the toast */
+	transform: translateX(-50%); /* subtract toast length */
+	bottom: 10%; /* 10% from the bottom */
+	font-family: Verdana;
+}
+
+/* Show the toast when clicking on a button (class added with JavaScript) */
+#Toast.show {
+	visibility: visible; /* Show the toast */
+	/* Add animation: Take 0.5 seconds to fade in and out the toast.
+	However, delay the fade out process for 2.5 seconds */
+	-webkit-animation: fadein 0.5s, fadeout 0.5s 2.5s;
+	animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+

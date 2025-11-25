@@ -1,0 +1,30 @@
+.about {
+  display: none;
+  position: absolute;
+  top: 92px;
+  right: 48px;
+  border: 3px solid #303040;
+  border-radius: 20px;
+  z-index: 9;
+  background-color: #c0c0c4;
+  color: #404050; 
+  font-family: Verdana;
+  font-size: 18px;
+  height: 220px;
+  width: 260px;
+  padding: 40px;
+  text-align: center;
+}
+
+.about .closebtn {
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  font-family: Verdana;
+  font-size: 24px;
+  color: #808080;
+  }
+  
+.about img {
+  width: 40px;
+}

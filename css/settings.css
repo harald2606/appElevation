@@ -1,0 +1,295 @@
+.buttongroup {
+	width: auto;
+	height: 32px;
+	margin: 24px 48px 0 48px;
+	display: grid;
+	grid-template-columns: 96px auto 96px;
+	grid-template-rows: 32px;
+}
+
+.button1 {
+	grid-row: 1;
+	grid-column: 1;
+}
+
+.button2 {
+	grid-row: 1;
+	grid-column: 2;
+}
+
+.button3 {
+	grid-row: 1;
+	grid-column: 3;
+}
+
+.buttons {
+	color: #404050;
+	background-color: #eeeeee;
+	width: 96px;
+	height: 40px;
+	border: 1px solid #a0a0b0;
+	border-radius: 5px;
+	background-color: #dddddd;
+	text-align: center;
+	font-size: 14px;
+	margin: 0px 0px 0px 0px;
+	cursor: pointer;
+}
+
+.settings {
+	display: none;
+	position: absolute;
+	top: 36px;
+	left: 48px;
+	border: 3px solid #303040;
+	border-radius: 20px;
+	z-index: 2;
+	background-color: #c0c0c4;
+	color: #404050;
+	font-family: Verdana;
+	font-size: 18px;
+	height: 592px;
+	width: 320px;
+}
+
+.settingsheader {
+	width: 100%;
+	height: 36px;
+	border-radius: 20px 20px 0 0;
+	font-size: 20px;
+	background-color: #ffffff33;
+	text-align: center;
+	padding-top: 14px;
+}
+
+.settings .closebtn {
+	position: absolute;
+	top: 12px;
+	right: 20px;
+	font-size: 24px;
+	color: #808080;
+}
+
+.languagegroup {
+	z-index: -1;
+	border: 2px solid #eeeeee;
+	height: 156px;
+	width: auto;
+	padding: 32px 0 0 24px;
+	margin: 0 24px 0 24px;
+	border: 2px solid #eeeeee;
+	display: grid;
+	grid-template-columns: auto;
+	grid-template-rows: 32px 8px 32px 8px 32px;
+}
+
+.box1 {
+	grid-row: 1;
+	grid-column: 1;
+}
+
+.box2 {
+	grid-row: 2;
+	grid-column: 1;
+}
+
+.box3 {
+	grid-row: 3;
+	grid-column: 1;
+}
+
+.box4 {
+	grid-row: 4;
+	grid-column: 1;
+}
+
+.box5 {
+	grid-row: 5;
+	grid-column: 1;
+}
+
+.languagecaption {
+	position: absolute;
+	width: 100px;
+	top: 64px;
+	left: 40px;
+	text-align: center;
+	font-size: 18px;
+	background-color: #c0c0c4;
+	color: #ffffff;
+}
+
+.toastgroup {
+	z-index: -1;
+	border: 2px solid #eeeeee;
+	height: 36px;
+	width: auto;
+	padding: 22px 100px 22px 100px;
+	margin: 0 24px 0 24px;
+	border: 2px solid #eeeeee;
+}
+
+.toastcaption {
+	position: absolute;
+	width: 100px;
+	top: 286px;
+	left: 40px;
+	text-align: center;
+	font-size: 18px;
+	background-color: #c0c0c4;
+	color: #ffffff;
+}
+
+.soundgroup {
+	z-index: -1;
+	border: 2px solid #eeeeee;
+	height: 36px;
+	width: auto;
+	padding: 22px 100px 22px 100px;
+	margin: 0 24px 0 24px;
+	border: 2px solid #eeeeee;
+}
+
+.soundcaption {
+	position: absolute;
+	width: 72px;
+	top: 404px;
+	left: 40px;
+	text-align: center;
+	font-size: 18px;
+	background-color: #c0c0c4;
+	color: #ffffff;
+}
+
+/* The container */
+.container {
+	display: block;
+	position: relative;
+	padding-top: 8px;
+	padding-left: 64px;
+	cursor: pointer;
+	font-size: 18px;
+	user-select: none;
+}
+
+/* Hide the default checkbox */
+.container input {
+	position: absolute;
+	opacity: 0;
+	cursor: pointer;
+	height: 0;
+	width: 0;
+}
+
+/* Create a custom checkbox */
+.checkmark {
+	position: absolute;
+	top: 6px;
+	left: 120px;
+	height: 25px;
+	width: 25px;
+	border: 1px solid #aaaaaa;
+	border-radius: 5px;
+	background-color: #eeeeee;
+}
+
+/* On mouse-over, add a grey background color */
+.container:hover input ~ .checkmark {
+	
+}
+
+/* When the checkbox is checked, add a gray background */
+.container input:checked ~ .checkmark {
+	border: 1px solid #dddddd;
+	background-color: #bbbbbb;
+}
+
+/* Create the checkmark/indicator (hidden when not checked) */
+.checkmark:after {
+	content: "";
+	position: absolute;
+	display: none;
+}
+
+/* Show the checkmark when checked */
+.container input:checked ~ .checkmark:after {
+	display: block;
+}
+
+/* Style the checkmark/indicator */
+.container .checkmark:after {
+	left: 8px;
+	top: 2px;
+	width: 8px;
+	height: 16px;
+	border: solid white;
+	border-width: 0 3px 3px 0;
+	-webkit-transform: rotate(45deg);
+	-ms-transform: rotate(45deg);
+	transform: rotate(45deg);
+}
+
+/* Create a custom swiper */
+.swiper {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #dddddd;
+	-webkit-transition: .4s;
+	transition: .4s;
+}
+
+.swiper:before {
+	position: absolute;
+	content: "";
+	height: 26px;
+	width: 26px;
+	left: 4px;
+	bottom: 4px;
+	background-color: white;
+	-webkit-transition: .4s;
+	transition: .4s;
+}
+
+input:checked+.swiper {
+	background-color: #aaaaaa;
+}
+
+input:focus+.swiper {
+	box-shadow: 0 0 1px #aaaaaa;
+}
+
+input:checked+.swiper:before {
+	-webkit-transform: translateX(26px);
+	-ms-transform: translateX(26px);
+	transform: translateX(26px);
+}
+
+/* Rounded swipers */
+.swiper.round {
+	border-radius: 34px;
+}
+
+.swiper.round:before {
+	border-radius: 50%;
+}
+
+/* The switch */
+.switch {
+	position: relative;
+	display: inline-block;
+	width: 60px;
+	height: 34px;
+}
+
+/* Hide the default checkbox */
+.switch input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+

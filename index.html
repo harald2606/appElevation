@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#F0F0F0"/>
+	<meta charset="UTF-8"/>
+	<link rel="apple-touch-icon" href="img/yoda192.png">
+	<link rel="manifest" href="manifest.json">
+	<link href="css/style.css" rel="stylesheet">
+	<link href="css/about.css" rel="stylesheet">
+	<link href="css/sidebar.css" rel="stylesheet">
+	<link href="css/settings.css" rel="stylesheet">
+	<link href="css/toast.css" rel="stylesheet">
+	<link href="css/cookies.css" rel="stylesheet">
+	<!-- jquery script -->
+	<script src="jquery/js/jquery-3.4.1.min.js"></script>
+	<script>window.$ = window.jQuery;</script>
+	<script src="js/cookies.js"></script>
+	<script src="js/events.js"></script>
+	<script src="js/preferences.js"></script>
+	<script src="js/app.js"></script>
+	<script src="js/nls.js"></script>
+	<script src="js/toast.js"></script>
+	<script src="js/register-sw.js"></script>
+</head>
+<body id="Body" class="background">
+	<audio id="Posada" autoplay loop>
+		<source src="audio/SantanaPosada.mp3" type="audio/mpeg">
+	</audio>
+	<div id="Header" class="header">
+		<img id="Drawer" class="drawer" src="img/drawer.png"
+			onclick="openSidebar()"></img>
+		<img id="Logo" class="logo"
+			src="img/yoda.png" onclick="clearPage()"></img>
+		<div class="title">Elevation Analyzer</div>
+	</div>
+	<div style="height: 92px"></div>
+	<div id="ElevationContainer" class="elevation-container">
+		<div id="Grid" class="maingroup">
+			<label class="text main11">Ascending Slope:</label>
+			<label id="ascend" class="value main13">0000</label>
+			<label class="text main31">Descending Slope:</label>
+			<label id="descend" class="value main33">0000</label>
+			<label class="text main51">Trackpoints:</label>
+			<label id="trkCount" class="value main53">0000</label>
+			<label id="OMapi" class="container main71">Open Meteo API
+				<input type="radio" name="options" id="OM" value="om">
+				<span id="OMmark" class="checkmark"></span>
+			</label>
+			<label id="OEapi" class="container main91">Open Elevation API
+				<input type="radio" name="options" id="OE" value="oe">
+				<span id="OEmark" class="checkmark"></span>
+			</label>
+			<label id="UPdele" class="container main111">Update Elevation
+				<input type="checkbox" name="update" id="UP" value="up">
+				<span id="UPmark" class="checkmark"></span>
+			</label>
+			<img id="openFile" class="main131 gpx" src="img/gpx72.png" onclick="openFile()"></img>
+			<div id="progressContainer" class="main131 progress-container">
+			</div>
+			<div id="progressIndicator" class="main131 progress-indicator">
+			</div>
+			<button type="button" id="buttonYes" class="download button-yes" onclick="downloadFile()">Yes</button>
+			<button type="button" id="buttonNo"	class="download button-no" onclick="showGPX()">No</button>
+		</div>
+		<form id="trackForm">
+			<input type="file" id="Track" class="track"></input>
+		</form>
+	</div>
+	<div id="Sidebar" class="sidebar">
+		<div class="closebtn" onclick="closeSidebar()">&times;</div>
+		<div class="grid-container">
+			<img class="sidebar-img item1" src="img/yoda.png"></img>
+			<div id="about" class="sidebar-text item2" onclick="openAbout()"></div>
+			<img class="sidebar-img item3" src="img/settings.png"></img>
+			<div id="settings" class="sidebar-text item4" onclick="openSettings()"></div>
+			<img class="sidebar-img item5" src="img/help.png"></img>
+			<div id="help" class="sidebar-text item6" onclick="showHelp()"></div>
+			<img class="sidebar-img item7" src="img/exit.png"></img>
+			<div id="exit" class="sidebar-text item8" onclick="showExit()"></div>
+		</div>
+	</div>
+	<div id="Settings" class="settings">
+		<div class="settingsheader">
+			<div id="settingsheader"></div>
+			<div class="closebtn" onclick="closeSettings()">&times;</div>
+		</div>
+		<div style="height: 24px"></div>
+		<div id="language" class="languagecaption"></div>
+		<div class=languagegroup>
+			<label id="label_en" class="container box1">en
+				<input type="radio" name="country" id="en" value="en">
+				<span class="checkmark"></span>
+			</label>
+			<div class="box2"></div>
+			<label id="label_de" class="container box3">de
+				<input type="radio" name="country" id="de" value="de">
+				<span class="checkmark"></span>
+			</label>
+			<div class="box4"></div>
+			<label id="label_it" class="container box5">it
+				<input type="radio" name="country" id="it" value="it">
+				<span class="checkmark"></span>
+			</label>
+		</div>
+		<div style="height: 32px"></div>
+		<div id="messages" class="toastcaption"></div>
+		<div class=toastgroup>
+			<label class="switch">
+				<input type="checkbox" id="Toasts">
+				<span class="swiper round"></span>
+			</label>
+		</div>
+		<div style="height: 32px"></div>
+		<div id="sound" class="soundcaption"></div>
+		<div class=soundgroup>
+			<label class="switch"  onclick="playSound('true', 'true')">
+				<input type="checkbox" id="Sound">
+				<span class="swiper round"></span>
+			</label>
+		</div>
+		<div class=buttongroup>
+			<button id="cancel" class="buttons button1"
+				onclick="closeSettings()"></button>
+			<div class=button2></div>
+			<button id="apply" class="buttons button3"
+				onclick="storeSettings()"></button>
+		</div>
+	</div>
+	<div id="About" class="about" onclick="closeAbout()">
+		<div class="closebtn">&times;</div>
+		<img src="img/yoda.png">
+		<div style="height: 32px"></div>
+		<p id="about1"></p>
+		<p id="about2"></p>
+		<p id="about3"></p>
+	</div>
+	<div id="Cookies" class="cookies" onclick="closeCookies()">
+		<div class="cookiesheader">Warning</div>
+		<div class="closebtn">&times;</div>
+		<div style="height: 24px"></div>
+		<img src="img/yoda.png">
+		<div style="height: 8px"></div>
+		<p>Please enable Cookies to continue</p>
+	</div>
+</body>
+</html>
